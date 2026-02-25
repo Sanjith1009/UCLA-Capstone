@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # This is a OpenCV and YOLO object detection tutorial designed for MAE162E
 
 ## installation
@@ -41,3 +42,6 @@ Then we could just run the example.
 ```
 python main.py
 ```
+=======
+# UCLA-Capstone
+>>>>>>> c0a073e212a96f15a194e2cbbea922870cda2483
